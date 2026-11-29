@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge ERP Simulado",
+  "Type": "App",
+  "Id": "RDb_KLiIxEep8o-3KqcuVQ",
+  "Reference": "rqSjE1-xgES6T6PCvjpxeg/RDb_KLiIxEep8o-3KqcuVQ",
+  "Created": "2025-05-28T17:21:16.494469Z",
+  "Updated": "2025-05-28T17:21:16.494469Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

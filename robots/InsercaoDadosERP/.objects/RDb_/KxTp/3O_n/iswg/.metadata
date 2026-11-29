@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Submeter",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "iswgjngJb0KAw2p2SlFFqQ",
+  "Reference": "rqSjE1-xgES6T6PCvjpxeg/iswgjngJb0KAw2p2SlFFqQ",
+  "ParentRef": "rqSjE1-xgES6T6PCvjpxeg/3O_nUlfAPE2L7l1w-yicqA",
+  "Created": "2025-06-10T22:13:39.3555272Z",
+  "Updated": "2025-06-10T22:13:39.3555272Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

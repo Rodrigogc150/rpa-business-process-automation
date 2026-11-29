@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="H8h0MyBUPUGEJ4cc4RkchQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="" CVScreenId="30e5cd19-b83a-4253-b410-968d2aad84bb" CvElementArea="708, 617, 530, 51" CvType="InputBox" DesignTimeRectangle="710, 619, 527, 47" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='nif' tag='INPUT' type='text' class='' aaname='NIF:' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="3efbf9a1-2963-49de-80a4-a2193af43137" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='ERP Simulado - Inserção de Dados' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="30e5cd19-b83a-4253-b410-968d2aad84bb" CvTextArea="707, 591, 37, 18" CvTextArgument="NIF:" CvType="Text" DesignTimeRectangle="710, 589, 500, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='NIF:' tag='LABEL' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='NIF:' /&gt;" Guid="3e7bb846-0a92-48b1-9f23-74433332833b" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="964a349d33f6cfd46c60ce81ccbc4cc6.png" xmlns="">0pfw9b3i8oE2iU7kBWis2rQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

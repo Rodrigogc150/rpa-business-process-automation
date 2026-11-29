@@ -1,0 +1,139 @@
+﻿Inserido: Ana Mendes, ana@email.com
+Inserido: João Pereira, joao@email.com
+Inserido: ..., ...
+Inserido: , 
+Inserido: , 
+Inserido: , 
+Inserido: , 
+Inserido: , 
+Inserido: , 
+Inserido: , 
+Inserido: Ana Mendes, ana@email.com
+Inserido: Ana Mendes, ana@email.com
+Inserido: João Pereira, joao@email.com
+Inserido: ..., ...
+Inserido: , 
+Inserido: , 
+Inserido: , 
+Inserido: , 
+Inserido: , 
+Inserido: , 
+Inserido: , 
+Inserido: Ana Mendes, ana@email.com
+Email: ana@email.com, 
+NIF: 123456789, 
+Produto: Impressora, 
+Inserido: Ana Mendes, ana@email.com
+Email: ana@email.com, 
+NIF: 123456789, 
+Produto: Impressora, 
+Quantidade: 1
+Inserido: João Pereira, joao@email.com
+Email: joao@email.com, 
+NIF: 987654321, 
+Produto: Teclado, 
+Quantidade: 2
+Inserido: ..., ...
+Email: ..., 
+NIF: ..., 
+Produto: ..., 
+Inserido: Ana Mendes, ana@email.com
+Email: ana@email.com, 
+NIF: 123456789, 
+Produto: Impressora, 
+Quantidade: 1
+Inserido: João Pereira, joao@email.com
+Email: joao@email.com, 
+NIF: 987654321, 
+Produto: Teclado, 
+Quantidade: 2
+Inserido: Carlos Oliveira, carlos@email.com
+Email: carlos@email.com, 
+NIF: 456789123, 
+Produto: Monitor, 
+Quantidade: 1
+Inserido: Sofia Carvalho, sofia@email.com
+Email: sofia@email.com, 
+NIF: 321654987, 
+Produto: Rato Wireless, 
+Quantidade: 3
+Inserido: Miguel Gonçalves, miguel@email.com
+Email: miguel@email.com, 
+NIF: 789123456, 
+Produto: Disco SSD, 
+Quantidade: 1
+Inserido: Rita Ferreira, rita@email.com
+Email: rita@email.com, 
+NIF: 654987321, 
+Produto: Colunas Bluetooth, 
+Quantidade: 2
+Inserido: Tiago Santos, tiago@email.com
+Email: tiago@email.com, 
+NIF: 852741963, 
+Produto: Webcam HD, 
+Quantidade: 1
+Inserido: , 
+Email: , 
+NIF: , 
+Produto: , 
+Quantidade: 
+Inserido: , 
+Email: , 
+NIF: , 
+Produto: , 
+Quantidade: 
+Inserido: , 
+Email: , 
+NIF: , 
+Produto: , 
+Quantidade: 
+Inserido: Ana Mendes, ana@email.com
+Email: ana@email.com, 
+NIF: 123456789, 
+Produto: Impressora, 
+Quantidade: 1
+Inserido: João Pereira, joao@email.com
+Email: joao@email.com, 
+NIF: 987654321, 
+Produto: Teclado, 
+Quantidade: 2
+Inserido: Carlos Oliveira, carlos@email.com
+Email: carlos@email.com, 
+NIF: 456789123, 
+Produto: Monitor, 
+Quantidade: 1
+Inserido: Sofia Carvalho, sofia@email.com
+Email: sofia@email.com, 
+NIF: 321654987, 
+Produto: Rato Wireless, 
+Quantidade: 3
+Inserido: Miguel Gonçalves, miguel@email.com
+Email: miguel@email.com, 
+NIF: 789123456, 
+Produto: Disco SSD, 
+Quantidade: 1
+Inserido: Rita Ferreira, rita@email.com
+Email: rita@email.com, 
+NIF: 654987321, 
+Produto: Colunas Bluetooth, 
+Quantidade: 2
+Inserido: Tiago Santos, tiago@email.com
+Email: tiago@email.com, 
+NIF: 852741963, 
+Produto: Webcam HD, 
+Quantidade: 1
+Inserido: Inês Costa, ines@email.com
+Email: ines@email.com, 
+NIF: 963258741, 
+Produto: Hub USB, 
+Quantidade: 4
+Inserido: Bruno Almeida, bruno@email.com
+Email: bruno@email.com, 
+NIF: 147258369, 
+Produto: Impressora Laser, 
+Quantidade: 1
+Inserido: Marta Lopes, marta@email.com
+Email: marta@email.com, 
+NIF: 369258147, 
+Produto: Portátil, 
+Quantidade: 1

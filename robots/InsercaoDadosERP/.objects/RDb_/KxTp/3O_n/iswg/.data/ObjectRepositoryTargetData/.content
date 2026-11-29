@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="A-IUJQCth02u11NV6qbacQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="" CVScreenId="30e5cd19-b83a-4253-b410-968d2aad84bb" CvElementArea="708, 889, 502, 53" CvTextArea="920, 905, 80, 17" CvTextArgument="Submeter" CvType="Button" DesignTimeRectangle="710, 890, 500, 50" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' /&gt;" Guid="42741b00-2e60-4d73-83a5-5ca39af58ce3" ScopeSelectorArgument="&lt;html app='msedge.exe' title='ERP Simulado - Inserção de Dados' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="3dddd182a8cba8453f0e1a6293df4687.png" xmlns="">0u40BqpwvnEyewPebTBCFdw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

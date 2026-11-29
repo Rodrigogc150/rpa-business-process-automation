@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Quantidade",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "awcXg-iWN0mnTVhOfg9nGg",
+  "Reference": "rqSjE1-xgES6T6PCvjpxeg/awcXg-iWN0mnTVhOfg9nGg",
+  "ParentRef": "rqSjE1-xgES6T6PCvjpxeg/3O_nUlfAPE2L7l1w-yicqA",
+  "Created": "2025-06-10T22:12:52.7778756Z",
+  "Updated": "2025-06-10T22:12:52.7778756Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

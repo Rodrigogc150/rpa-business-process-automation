@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="XQ6tYaA3zUGcw5g9pIK5kA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="" CVScreenId="1e640891-a1fd-485b-8236-da7a54c9e10a" CvElementArea="708, 425, 529, 51" CvType="InputBox" DesignTimeRectangle="708, 425, 529, 51" ElementType="InputBox" Guid="1e85be8f-29cb-44fc-955a-b8720847cd18" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='Chrome_WidgetWin_1' title='ERP Simulado - Inserção de Dados - Pessoal - Microsoft​ Edge' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="1e640891-a1fd-485b-8236-da7a54c9e10a" CvTextArea="709, 400, 58, 17" CvTextArgument="Nome:" CvType="Text" DesignTimeRectangle="709, 400, 58, 17" ElementType="Text" Guid="a39a2991-7848-4e10-b429-2e378d91632d" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="107fdc1f53c4fec96d97e4c1270c4387.png" xmlns="">0_73jEvMpREi0ebAtFunBRg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
